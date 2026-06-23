@@ -1,0 +1,8 @@
+git init 
+git config user.name "user name"
+git config user.email "user.email"
+touch 
+git add .
+git status
+git commit -m "added a1.txt" a1.txt
+git log --oneline  
