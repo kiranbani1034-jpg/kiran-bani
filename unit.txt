@@ -1,0 +1,12 @@
+cd Desktop
+cd folder
+mkdir file name
+git init 
+git config user.name "name"
+git config user.email "email"
+touch 
+git add .
+git status
+git commit -m "added a1.txt" a1.txt
+git log --onelline
+
