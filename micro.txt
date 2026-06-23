@@ -1,0 +1,7 @@
+git branch 
+git branch branch name 
+git switch branch name  
+git checkout -b branch name
+git push origin branch name
+git push origin -d branch name 
+
